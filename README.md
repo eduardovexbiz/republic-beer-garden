@@ -32,8 +32,14 @@ Para usar Supabase, copia `.env.example` a `.env` y llena `VITE_SUPABASE_URL` y 
 
 ## Carpetas
 - `apps/`: las cuatro vistas. `shared/`: carta, dinero, tipos y la capa de datos (`datos-prueba.ts` y `datos-supabase.ts` cumplen la misma interfaz).
-- `prototipo/`: el prototipo original del cliente, tal cual (`node prototipo/build.mjs`). Se porta a `apps/mesa` en la fase 1.
+- `prototipo/`: el prototipo original del cliente, tal cual (`node prototipo/build.mjs`). Ya está portado a `apps/mesa`; se deja como referencia.
 
 ## Estado
-Fase 0 (kit). Las vistas son esqueletos que ya funcionan con datos de prueba; la fase 1 les da el diseño completo.
-Valores legales y de pago de ejemplo, marcados `LEGAL: confirmar con el local`.
+Fase 1 (interfaz completa con datos de prueba). Para probarla: `npm run dev` y abrir en pestañas distintas:
+
+- `/mesa/?mesa=12`: el cliente (carta, pedido, cuenta, Pago Móvil, timbre).
+- `/mesonero/`: elige a Pedro, Luis o María.
+- `/caja/`: elige a Carla.
+- `/admin/`: personal, mesas y mesonero de cada una, agotados, QR imprimibles, tasa y reinicio de los datos de prueba.
+
+Lo que se hace en una pestaña aparece en las demás al momento. Con `VITE_SUPABASE_URL` y `VITE_SUPABASE_ANON_KEY` las mismas pantallas usan la base real (fase 2); además hay que desplegar la función `supabase/functions/crear-personal` para que el admin cree usuarios.

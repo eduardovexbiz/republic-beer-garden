@@ -8,4 +8,6 @@ export function usarLocal(): Local | null {
   useEffect(() => { const cargar = () => datos.local().then(setLocal); cargar(); return datos.alCambiar(cargar); }, []);
   return local;
 }
-export const nombreCuenta = (l: Local, c: Local['cuentas'][number]) => c.nombre ?? 'Mesa ' + (l.mesas.find((m) => m.id === c.mesa_id)?.numero ?? '?');
+export const nombreCuenta = (l: Local, c: Local['cuentas'][number]) => c.mesa_id != null ? 'Mesa ' + (l.mesas.find((m) => m.id === c.mesa_id)?.numero ?? '?') + (c.nombre ? ' · ' + c.nombre : '') : (c.nombre ?? 'Cuenta suelta');
+export const zonaDe = (l: Local, id: number | null) => l.zonas.find((z) => z.id === id)?.nombre ?? '—';
+export const personaDe = (l: Local, id: string | null) => l.personal.find((p) => p.user_id === id)?.nombre ?? '—';
