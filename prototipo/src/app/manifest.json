@@ -1,0 +1,44 @@
+{
+  "output": "dist/app/index.html",
+  "assetDirs": [
+    "app/assets",
+    "assets"
+  ],
+  "parts": [
+    "app/shell/01-head.html",
+    "app/styles/00-tokens.css",
+    "app/styles/10-piezas.css",
+    "app/styles/20-pantallas.css",
+    "app/styles/30-hojas-pedido.css",
+    "app/styles/40-pago-seguimiento.css",
+    "app/styles/50-iteracion-final.css",
+    "app/styles/60-estudio.css",
+    "app/styles/70-fotos-transiciones.css",
+    "app/styles/80-pulido.css",
+    "app/markup/00-iconos.html",
+    "app/markup/10-app.html",
+    "app/js/00-config.js",
+    "shared/10-base.js",
+    "shared/20-carta.js",
+    "shared/30-carrito-pedidos.js",
+    "app/js/20-dinero-vista.js",
+    "app/js/22-fotos-ofertas.js",
+    "app/js/40-nucleo-ui.js",
+    "app/js/50-bienvenida-mesa.js",
+    "app/js/60-carta.js",
+    "app/js/70-hojas.js",
+    "app/js/75-pedido.js",
+    "app/js/80-pago.js",
+    "app/js/85-seguimiento.js",
+    "app/js/87-mis-pedidos.js",
+    "app/js/88-estudio.js",
+    "app/js/90-arranque.js"
+  ],
+  "copiar": [
+    [
+      "app/img",
+      "dist/app/img",
+      "\\.(webp|json)$"
+    ]
+  ]
+}

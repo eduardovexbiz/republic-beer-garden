@@ -1,0 +1,22 @@
+{
+  "licencia": "Licencia Unsplash (https://unsplash.com/license): uso libre, también comercial, sin pago. No incluye Unsplash+. Las fotos son de referencia, no de los platos del local.",
+  "fotos": {
+    "hero": { "id": "photo-1760837860688-ea84bc893206", "pagina": "https://unsplash.com/es/fotos/bar-al-aire-libre-decorado-con-guirnaldas-de-luces-por-la-noche-i_5RWNzpzXs", "autor": "@the_mystic" },
+    "cerveza": { "id": "photo-1696271026741-2ae55e303ba0", "pagina": "https://unsplash.com/es/fotos/un-tazon-de-metal-lleno-de-botellas-de-cerveza-bzLOD978gZ0", "autor": "@brittneyweng" },
+    "hamburguesa": { "id": "photo-1651993841930-946a700c1524", "pagina": "https://unsplash.com/es/fotos/una-hamburguesa-en-una-mesa-xy1fvDqE3R4", "autor": "@rajasekhar21" },
+    "hamburguesa-gourmet": { "id": "photo-1572829329109-a738a0d21659", "pagina": "https://unsplash.com/es/fotos/hamburguesa-con-lechuga-y-jamon-Gzska_H5VXQ", "autor": "@roberteurodjo" },
+    "pizza": { "id": "photo-1613564834361-9436948817d1", "pagina": "https://unsplash.com/es/fotos/pizza-en-bandeja-redonda-de-madera-marron-Nq9KlQTTEbQ", "autor": "@sahal_hameed" },
+    "calzone": { "id": "photo-1753656681797-3234c89d6d4d", "pagina": "https://unsplash.com/es/fotos/un-delicioso-calzone-se-asienta-sobre-una-tabla-de-madera-6jOG00umfag", "autor": "@bahar_mr" },
+    "parrilla": { "id": "photo-1588182657969-777d766e31ab", "pagina": "https://unsplash.com/es/fotos/fuego-en-parrilla-de-carbon-negro-q_xW-2ICvfA", "autor": "@yula33" },
+    "alitas": { "id": "photo-1780037384670-63862da64775", "pagina": "https://unsplash.com/es/fotos/alitas-de-pollo-glaseadas-con-salsa-para-mojar-apio-y-zanahorias-QFtgs9cJoWo", "autor": "@yanahd" },
+    "tequenos": { "id": "photo-1734774924912-dcbb467f8599", "pagina": "https://unsplash.com/es/fotos/un-plato-negro-cubierto-con-comida-frita-junto-a-una-taza-de-salsa-para-mojar-sdz8yS12NoY", "autor": "@snappr" },
+    "ensalada": { "id": "photo-1746211108786-ca20c8f80ecd", "pagina": "https://unsplash.com/es/fotos/una-deliciosa-ensalada-cesar-se-presenta-en-una-mesa-UdLsLK_KFLw", "autor": "@cliffer14" },
+    "club": { "id": "photo-1712746784291-e29d5d2694d4", "pagina": "https://unsplash.com/es/fotos/un-sandwich-cortado-por-la-mitad-encima-de-un-plato-blanco-6UjpUPobTUA", "autor": "@nimanaseri" },
+    "mojito": { "id": "photo-1546171753-97d7676e4602", "pagina": "https://unsplash.com/es/fotos/bebida-de-lima-sobre-tabla-de-madera-pb7oJwtNVU4", "autor": "@samhojati" },
+    "whisky": { "id": "photo-1767536196118-9f0592594dcc", "pagina": "https://unsplash.com/es/fotos/un-vaso-de-whisky-con-una-gran-esfera-de-hielo-tA0qT7dDCxk", "autor": "@stefaniejockschat" },
+    "ron": { "id": "photo-1621873495884-845a939892d1", "pagina": "https://unsplash.com/es/fotos/vaso-transparente-con-liquido-marron-sobre-mesa-de-madera-marron-ibh9J-fIgZU", "autor": "@novokayn" },
+    "vino": { "id": "photo-1722307036188-57649793ddcf", "pagina": "https://unsplash.com/es/fotos/una-copa-de-vino-sobre-una-mesa-c9k1Y4iXpeY", "autor": "@austin_7792" },
+    "papas": { "id": "photo-1714651620426-1ae32ca6b418", "pagina": "https://unsplash.com/es/fotos/un-vaso-de-metal-lleno-de-papas-fritas-encima-de-una-mesa-nrnrEUKCyT4", "autor": "@drunkenchimp" },
+    "combo": { "id": "photo-1457460866886-40ef8d4b42a0", "pagina": "https://unsplash.com/es/fotos/hamburguesa-y-papas-fritas-en-plato-Nb_Q-M3Cdzg", "autor": "@eddie2oh" }
+  }
+}

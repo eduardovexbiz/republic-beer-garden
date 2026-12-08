@@ -1,0 +1,11 @@
+{
+  "output": "dist/estudio/analisis.html",
+  "assetDirs": ["app/assets", "assets"],
+  "parts": [
+    "estudio/01-head.html",
+    "app/styles/00-tokens.css",
+    "estudio/10-analisis.css",
+    "estudio/20-cuerpo.html",
+    "estudio/30-analisis.js"
+  ]
+}

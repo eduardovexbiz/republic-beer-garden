@@ -1,0 +1,98 @@
+  <!-- ============ CAPÍTULO 2 · MENÚ (demo del cliente) ============ -->
+  <section class="panel" id="panel-c2" role="tabpanel" aria-labelledby="tab-c2" hidden>
+    <h2 class="sr-only">Menú: la demo del cliente</h2>
+    <div class="mn-wrap">
+      <aside class="mn-side">
+        <p class="display">Así pide<br>tu mesa</p>
+        <p class="lead">Escanea el QR de la mesa o escribe su número. Elige, paga y sigue tu pedido.</p>
+        <ol class="mn-steps" id="mn-steps" aria-label="Pasos del cliente">
+          <li data-s="scan"><b>1</b><span>Mesa</span></li>
+          <li data-s="menu"><b>2</b><span>Menú</span></li>
+          <li data-s="pay"><b>3</b><span>Pago</span></li>
+          <li data-s="track"><b>4</b><span>Seguimiento</span></li>
+        </ol>
+        <p class="sub">Pruébalo completo: arma un pedido, págalo y míralo llegar a <button class="link" type="button" data-goto="c3">Cocina y barra</button>.</p>
+        <p class="tag-demo">Demo: el pago es simulado y no se cobra nada</p>
+      </aside>
+
+      <div class="mn-stage">
+        <p class="mn-hint">Pruébalo: escanea, elige, paga y mira el seguimiento.</p>
+
+        <div class="phone" id="phone">
+          <!-- 1 · Mesa -->
+          <section class="scr scr-scan" id="scr-scan" aria-labelledby="scan-h">
+            <h3 class="scr-title" id="scan-h" tabindex="-1">Escanea el QR de tu mesa</h3>
+            <p class="scr-sub">Apunta la cámara al código que está en tu mesa.</p>
+            <div class="vf" id="vf" aria-hidden="true">
+              <div class="vf-qr" id="vf-qr"></div>
+              <i class="vf-c c1"></i><i class="vf-c c2"></i><i class="vf-c c3"></i><i class="vf-c c4"></i>
+              <i class="vf-line"></i>
+              <div class="vf-ok" id="vf-ok"><svg viewBox="0 0 24 24" class="ic"><path d="M5 12.5l4.500 4.500L19 7.500"/></svg><span id="vf-ok-t">Mesa 12</span></div>
+            </div>
+            <button class="btn primary" type="button" id="btn-scan">Simular escaneo</button>
+            <p class="or"><span>o escribe tu número de mesa</span></p>
+            <form class="tbl-form" id="tbl-form" novalidate>
+              <label class="sr-only" for="tbl-in">Número de mesa</label>
+              <input id="tbl-in" name="mesa" inputmode="numeric" pattern="[0-9]*" maxlength="2" placeholder="Ej. 12" autocomplete="off" aria-describedby="tbl-err">
+              <button class="btn" type="submit">Entrar</button>
+            </form>
+            <p class="err" id="tbl-err" role="alert"></p>
+            <p class="mini">Demo con mesas del 1 al 30. Datos ilustrativos.</p>
+          </section>
+
+          <!-- 2 · Menú -->
+          <section class="scr" id="scr-menu" hidden aria-label="Menú del local">
+            <header class="mn-head">
+              <button class="tbl-chip" type="button" id="tbl-chip" aria-label="Cambiar de mesa"><span>Mesa <b id="tbl-n">12</b></span><small>cambiar</small></button>
+              <div class="cur" role="group" aria-label="Moneda de los precios">
+                <button type="button" data-cur="USD" aria-pressed="true">$</button>
+                <button type="button" data-cur="VES" aria-pressed="false">Bs</button>
+              </div>
+            </header>
+            <div class="mn-search">
+              <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.500"/><path d="M16 16l4.500 4.500"/></svg>
+              <input id="mn-q" type="search" placeholder="Buscar en el menú" aria-label="Buscar en el menú" autocomplete="off">
+            </div>
+            <nav class="mn-cats" id="mn-cats" aria-label="Categorías del menú"></nav>
+            <div class="mn-scroll" id="mn-scroll"><div id="mn-list"></div></div>
+            <footer class="cartbar" id="cartbar">
+              <div class="cb-info"><span class="cb-n" id="cb-n">Tu pedido está vacío</span><strong class="cb-t" id="cb-t">$0.00</strong></div>
+              <button class="btn primary" type="button" id="cb-btn" disabled>Ver pedido</button>
+            </footer>
+          </section>
+
+          <!-- 3 · Pago -->
+          <section class="scr scr-pay" id="scr-pay" hidden aria-labelledby="pay-h">
+            <button class="back" type="button" id="pay-back">Volver al menú</button>
+            <h3 class="scr-title" id="pay-h" tabindex="-1">Pagar</h3>
+            <p class="demo-banner">Pasarela simulada. No se cobra nada. Los métodos de pago se definen con el local.</p>
+            <div class="pay-sum" id="pay-sum"></div>
+            <div class="seg" role="radiogroup" aria-label="Pagar en">
+              <button type="button" role="radio" data-pay="USD" aria-checked="true">Dólares</button>
+              <button type="button" role="radio" data-pay="VES" aria-checked="false">Bolívares</button>
+            </div>
+            <p class="pay-amt" id="pay-amt"></p>
+            <p class="pay-rate">Tasa del día: Bs. <input id="rate-in" inputmode="decimal" aria-label="Tasa del día en bolívares por dólar" value="981"> por US$1</p>
+            <button class="btn primary big" type="button" id="pay-go">Pagar (simulado)</button>
+          </section>
+
+          <!-- 4 · Seguimiento -->
+          <section class="scr scr-track" id="scr-track" hidden aria-labelledby="trk-h">
+            <h3 class="scr-title" id="trk-h" tabindex="-1">Pedido recibido</h3>
+            <p class="scr-sub" id="trk-sub"></p>
+            <ol class="trk" id="trk" aria-label="Estado del pedido"></ol>
+            <p class="mini" id="trk-note">El estado cambia cuando la cocina y la barra lo actualizan.</p>
+            <div class="trk-act">
+              <button class="btn primary" type="button" data-goto="c3">Verlo en Cocina y barra</button>
+              <button class="btn" type="button" id="trk-new">Hacer otro pedido</button>
+            </div>
+          </section>
+
+          <div class="sheet-bg" id="sheet-bg" hidden><div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-t"></div></div>
+          <div class="p-toast" id="p-toast" role="status" aria-live="polite"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+

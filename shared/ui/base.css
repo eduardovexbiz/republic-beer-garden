@@ -1,0 +1,21 @@
+/* Tokens del diseño "Jardín de noche" (ver prototipo/docs/DESIGN-SYSTEM.md). */
+:root {
+  --fondo: #12201A; --sup: #1A2B23; --sup-alta: #22362C; --linea: #2E4639; --borde: #6E8277;
+  --texto: #F4EBDD; --texto-2: #B8B1A2; --oro: #E9B44C; --sobre-oro: #1B1405;
+  --listo: #7FD19B; --prep: #94BDE8; --aviso: #F2A25C; --error: #F08A7E;
+  --display: 'Big Shoulders Display', 'Arial Narrow', sans-serif;
+  --txt: 'Bricolage Grotesque', system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--fondo); color: var(--texto); font: 16px/1.4 var(--txt); }
+h1, h2 { font-family: var(--display); text-transform: uppercase; margin: 0 0 .5rem; letter-spacing: .5px; }
+button { font: inherit; min-height: 44px; border-radius: 14px; padding: .5rem 1rem; cursor: pointer; border: 2px solid var(--borde); background: transparent; color: var(--texto); }
+button.prim { background: var(--oro); color: var(--sobre-oro); border-color: var(--oro); font-weight: 700; }
+input, select { font: inherit; min-height: 44px; border-radius: 12px; border: 2px solid var(--borde); background: var(--sup); color: var(--texto); padding: .5rem .75rem; }
+.tarj { background: var(--sup); border: 2px solid var(--linea); border-radius: 18px; padding: .75rem 1rem; }
+.fx { display: flex; gap: .5rem; align-items: center; justify-content: space-between; }
+.dim { color: var(--texto-2); }
+.pild { display: inline-block; border-radius: 999px; padding: .1rem .7rem; font-weight: 600; }
+.p-aviso { background: var(--aviso); color: #1B1405; } .p-prep { background: var(--prep); color: #12201A; } .p-listo { background: var(--listo); color: #12201A; }
+.pagina { max-width: 1200px; margin: 0 auto; padding: 1rem; display: grid; gap: 1rem; }
+.aviso-modo { background: var(--sup-alta); color: var(--texto-2); text-align: center; padding: .25rem; font-size: 14px; }

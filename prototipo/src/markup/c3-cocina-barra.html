@@ -1,0 +1,65 @@
+  <!-- ============ CAPÍTULO 3 · COCINA Y BARRA (mini demo de funciones) ============ -->
+  <section class="panel" id="panel-c3" role="tabpanel" aria-labelledby="tab-c3" hidden>
+    <div class="chap kd">
+      <header class="chap-head">
+        <div>
+          <h2 class="display">Cocina y barra</h2>
+          <p class="lead">Cada estación ve solo lo suyo. La mesa lo ve todo.</p>
+        </div>
+        <p class="tag-demo">Datos ilustrativos</p>
+      </header>
+
+      <p class="kd-intro">Prueba las funciones: mueve los pedidos, cambia de estación y marca un producto como agotado. Si pagaste un pedido en <button class="link" type="button" data-goto="c2">Menú</button>, está aquí con la etiqueta amarilla, y lo que marques se ve en el teléfono del cliente.</p>
+
+      <div class="kd-tools">
+        <div class="kd-filter-wrap">
+          <span class="kd-lab" id="kd-filter-l">Pantalla de</span>
+          <div class="kd-filter" id="kd-filter" role="group" aria-labelledby="kd-filter-l"></div>
+        </div>
+        <div class="kd-acts">
+          <button class="btn primary" type="button" id="kd-new">Pedido de prueba</button>
+          <button class="btn" type="button" id="kd-snd" aria-pressed="false">Sonido: apagado</button>
+        </div>
+      </div>
+      <p class="sr-only" id="kd-live" role="status" aria-live="polite"></p>
+
+      <section class="kd-sec" aria-labelledby="kd-ready-h">
+        <h3 class="kd-h" id="kd-ready-h" tabindex="-1">Para entregar <span class="kd-n" id="kd-ready-n">0</span></h3>
+        <div class="kd-ready" id="kd-ready"></div>
+      </section>
+
+      <section class="kd-sec" aria-labelledby="kd-grid-h">
+        <h3 class="kd-h" id="kd-grid-h">En preparación <span class="kd-n" id="kd-grid-n">0</span></h3>
+        <div class="kd-grid" id="kd-grid"></div>
+      </section>
+
+      <div class="kd-bottom">
+        <section class="card kd-so" aria-labelledby="kd-so-h">
+          <h3 id="kd-so-h">Agotados al instante</h3>
+          <p class="note">Marca un producto y el cliente lo ve como <b>Agotado</b> en el Menú, sin recargar nada.</p>
+          <div class="kd-so-row">
+            <label class="sr-only" for="so-sel">Producto que se agotó</label>
+            <select id="so-sel"></select>
+            <button class="btn" type="button" id="so-btn">Marcar agotado</button>
+          </div>
+          <div class="kd-so-list" id="so-list" aria-live="polite"></div>
+          <p class="note kd-so-link">Míralo en el <button class="link" type="button" data-goto="c2">Menú</button>.</p>
+        </section>
+
+        <section class="card kd-feats" aria-labelledby="kd-f-h">
+          <h3 id="kd-f-h">Lo que esta pantalla podría tener</h3>
+          <ul class="feat-list">
+            <li><span class="feat-t demo">En la demo</span><span>Una pantalla por estación: cocina, parrilla, pizzas y barra.</span></li>
+            <li><span class="feat-t demo">En la demo</span><span>Reloj en cada comanda y aviso de demora.</span></li>
+            <li><span class="feat-t demo">En la demo</span><span>Notas del cliente en la comanda de la estación que corresponde.</span></li>
+            <li><span class="feat-t demo">En la demo</span><span>El pedido sale a la mesa solo cuando todas las estaciones terminan.</span></li>
+            <li><span class="feat-t demo">En la demo</span><span>Aviso sonoro cuando llega un pedido.</span></li>
+            <li><span class="feat-t">Posible</span><span>Tiempo de alerta distinto para cada estación.</span></li>
+            <li><span class="feat-t">Posible</span><span>Imprimir la comanda, si el local la quiere en papel.</span></li>
+          </ul>
+        </section>
+      </div>
+    </div>
+  </section>
+
+

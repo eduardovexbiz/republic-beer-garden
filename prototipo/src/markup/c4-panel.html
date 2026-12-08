@@ -1,0 +1,104 @@
+  <!-- ============ CAPÍTULO 4 · PANEL DEL DUEÑO (mini demo de funciones) ============ -->
+  <section class="panel" id="panel-c4" role="tabpanel" aria-labelledby="tab-c4" hidden>
+    <div class="chap ad">
+      <header class="chap-head">
+        <div>
+          <h2 class="display">Panel del dueño</h2>
+          <p class="lead">Una noche completa, en una sola pantalla.</p>
+        </div>
+        <p class="tag-demo">Datos ilustrativos</p>
+      </header>
+
+      <p class="kd-intro">Así se vería el cierre de una noche. Los pedidos que hagas en la demo se suman a estos números, y la tasa del día se cambia desde aquí.</p>
+
+      <div class="ad-grid">
+        <section class="card ad-hero" aria-labelledby="ad-hero-k">
+          <h3 class="ad-k" id="ad-hero-k">Ventas de la noche</h3>
+          <p class="ad-big" id="ad-big">$0</p>
+          <p class="ad-bs" id="ad-bs"></p>
+          <div class="ad-rate">
+            <label for="ad-rate">Tasa del día: Bs.</label>
+            <input id="ad-rate" inputmode="decimal" value="981" aria-describedby="ad-rate-n">
+            <span>por US$1</span>
+          </div>
+          <p class="note" id="ad-rate-n">Cámbiala una vez y el menú del cliente se ajusta.</p>
+        </section>
+
+        <div class="ad-tiles" id="ad-tiles"></div>
+
+        <section class="card ad-chart" aria-labelledby="hc-h">
+          <div class="ad-card-h">
+            <div>
+              <h3 id="hc-h">Ventas por hora</h3>
+              <p class="note">US$ vendidos en cada hora, de 4 pm a 4 am.</p>
+            </div>
+            <button class="mini-btn" type="button" data-twin="hc-tbl" aria-expanded="false" aria-controls="hc-tbl">Ver tabla</button>
+          </div>
+          <div class="hc" id="hc"></div>
+          <p class="hc-read" id="hc-read"></p>
+          <ul class="legend" aria-label="Leyenda">
+            <li><i class="sw pm"></i>Antes de las 12 am</li>
+            <li><i class="sw am"></i>Desde las 12 am</li>
+            <li><i class="sw demo"></i>Tu demo</li>
+          </ul>
+          <div class="tbl-wrap" id="hc-tbl" hidden></div>
+        </section>
+
+        <section class="card ad-heat" aria-labelledby="ht-h">
+          <div class="ad-card-h">
+            <div>
+              <h3 id="ht-h">Mesas que más venden</h3>
+              <p class="note">Ventas de cada mesa, en 3 zonas.</p>
+            </div>
+            <button class="mini-btn" type="button" data-twin="ht-tbl" aria-expanded="false" aria-controls="ht-tbl">Ver tabla</button>
+          </div>
+          <div class="ht" id="ht"></div>
+          <p class="hc-read" id="ht-read"></p>
+          <div class="ramp" aria-label="Escala de color: de menos a más ventas">
+            <span>Menos</span><i style="background:#33291A"></i><i style="background:#5A4616"></i><i style="background:#7E5F10"></i><i style="background:#E0A810"></i><i style="background:#FFC81E"></i><span>Más</span>
+          </div>
+          <div class="tbl-wrap" id="ht-tbl" hidden></div>
+        </section>
+
+        <section class="card ad-live" aria-labelledby="lv-h">
+          <h3 id="lv-h">Esta demo, en vivo</h3>
+          <p class="note">Cada pedido que haces aquí se mide y se suma al panel.</p>
+          <div id="lv"></div>
+        </section>
+
+        <section class="card ad-top" aria-labelledby="tp-h">
+          <div class="ad-card-h">
+            <div>
+              <h3 id="tp-h">Lo más pedido</h3>
+              <p class="note">Veces que se pidió cada producto.</p>
+            </div>
+            <button class="mini-btn" type="button" data-twin="tp-tbl" aria-expanded="false" aria-controls="tp-tbl">Ver tabla</button>
+          </div>
+          <div id="tp"></div>
+          <div class="tbl-wrap" id="tp-tbl" hidden></div>
+        </section>
+
+        <section class="card ad-st" aria-labelledby="sn-h">
+          <h3 id="sn-h">Comandas por estación</h3>
+          <p class="note">Cuánto trabajo recibió cada pantalla.</p>
+          <div id="sn"></div>
+        </section>
+
+        <section class="card ad-feats" aria-labelledby="af-h">
+          <h3 id="af-h">Lo que el dueño podría manejar desde aquí</h3>
+          <ul class="feat-list feat-2">
+            <li><span class="feat-t demo">En la demo</span><span>Ventas por hora, por mesa y por producto.</span></li>
+            <li><span class="feat-t demo">En la demo</span><span>Tasa del día en bolívares, editable.</span></li>
+            <li><span class="feat-t demo">En la demo</span><span>Tiempos de preparación y de entrega medidos pedido a pedido.</span></li>
+            <li><span class="feat-t demo">En la demo</span><span>Productos agotados al instante, desde Cocina y barra.</span></li>
+            <li><span class="feat-t">Posible</span><span>Cambiar precios y productos del menú sin tocar código.</span></li>
+            <li><span class="feat-t">Posible</span><span>Roles: dueño, encargado, cocina y barra, cada uno con su acceso.</span></li>
+            <li><span class="feat-t">Posible</span><span>Regenerar o desactivar el QR de una mesa.</span></li>
+            <li><span class="feat-t">Posible</span><span>Reporte del turno para descargar.</span></li>
+          </ul>
+        </section>
+      </div>
+    </div>
+  </section>
+
+

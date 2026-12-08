@@ -1,0 +1,32 @@
+<main id="app">
+<!-- F1: vista de piezas para verificar tokens e íconos. Se reemplaza por las pantallas en F2. -->
+<section style="padding:32px var(--gutter);display:grid;gap:20px;max-width:456px;margin:0 auto">
+  <h1 class="display" style="font-size:var(--d-44)">Piezas</h1>
+  <p style="display:flex;align-items:baseline;gap:12px" class="display"><span style="font-size:var(--d-120);color:var(--c-accion)">12</span><span style="font-size:var(--d-120)">104</span></p>
+  <button class="btn btn-principal" type="button">Ir a pagar</button>
+  <button class="btn btn-secundario" type="button">Ver comprobante</button>
+  <div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center">
+    <button class="precio-mas" type="button" aria-label="Agregar Bacon Burger">Bs 8.730,90<span class="mas-disco"><svg class="ic" aria-hidden="true"><use href="#i-mas"/></svg></span></button>
+    <div class="contador" role="group" aria-label="Cantidad de Bacon Burger">
+      <button type="button" aria-label="Quitar uno"><svg class="ic" aria-hidden="true"><use href="#i-menos"/></svg></button>
+      <output>1</output>
+      <button type="button" aria-label="Agregar otro"><svg class="ic" aria-hidden="true"><use href="#i-mas"/></svg></button>
+    </div>
+  </div>
+  <div class="pestanas" style="padding:0">
+    <button class="pestana" type="button">Promos</button>
+    <button class="pestana" type="button" aria-current="true">Hamburguesas</button>
+    <button class="pestana" type="button">Cerveza</button>
+  </div>
+  <div style="display:flex;flex-wrap:wrap;gap:10px">
+    <span class="estado estado-listo">Listo</span><span class="estado estado-preparando">Preparando</span>
+    <span class="estado estado-demorado">Demorado</span><span class="estado estado-agotado">Agotado</span>
+  </div>
+  <div style="display:flex;gap:12px">
+    <button class="btn-icono btn" type="button" aria-label="Buscar"><svg class="ic" aria-hidden="true"><use href="#i-buscar"/></svg></button>
+    <button class="btn-chip btn" type="button"><svg class="ic" aria-hidden="true"><use href="#i-campana"/></svg>Mesonero</button>
+  </div>
+</section>
+</main>
+</body>
+</html>

@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.vercel
+.env*
+!.env.example
+.DS_Store
+Thumbs.db
+prototipo/tools/capturas/
+prototipo/tools/estudio/
+_*.png
+*.tmp
+supabase/.temp/

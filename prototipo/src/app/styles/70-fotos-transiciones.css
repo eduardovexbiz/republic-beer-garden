@@ -1,0 +1,132 @@
+/* =====================================================================
+   Fotos, tarjetas, Mis pedidos y transiciones
+   Las fotos se tiñen hacia la paleta (velos en verde Botella) para que todas entren en el mismo moodboard.
+   ===================================================================== */
+
+/* ---- Fotos: aparecen una sola vez, con un fundido lento ---- */
+.foto { display: block; opacity: 0; transform: scale(1.035); filter: saturate(.9) contrast(1.04) brightness(.92);
+  transition: opacity var(--m-foto) var(--ease-suave), transform var(--m-foto) var(--ease-suave); }
+.foto.cargada { opacity: 1; transform: none; }
+.foto.sin-foto { visibility: hidden; }
+
+/* ---- 1. Bienvenida con foto a sangre ---- */
+.bienvenida { position: relative; isolation: isolate; }
+.bv-foto { position: absolute; z-index: -1; top: 0; left: 0; right: 0; height: 64%; overflow: hidden; background: var(--c-superficie); }
+.bv-img { width: 100%; height: 100%; object-fit: cover; object-position: center 35%; }
+.bv-foto::after { content: ''; position: absolute; inset: 0;
+  background: linear-gradient(180deg, var(--c-foto-velo) 0%, var(--c-foto-velo) 30%, var(--c-foto-velo-fuerte) 62%, var(--c-fondo) 100%); }
+.bienvenida .abierto { padding: 6px 12px 6px 10px; border-radius: var(--r-pildora); background: var(--c-boton-sobre-foto); color: var(--c-texto);
+  -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); }
+.bienvenida .bv-cab img { filter: drop-shadow(0 2px 10px var(--c-foto-velo-fuerte)); }
+.bienvenida .bv-pre { color: var(--c-texto); }
+
+/* ---- 2. Carta: promo con foto ---- */
+.promo-con-foto { position: relative; isolation: isolate; overflow: hidden; min-height: 150px; }
+.promo-foto { position: absolute; z-index: -1; top: 0; bottom: 0; right: 0; width: 66%; }
+.promo-img { width: 100%; height: 100%; object-fit: cover; }
+.promo-foto::after { content: ''; position: absolute; inset: 0;
+  background: linear-gradient(90deg, var(--c-superficie) 0%, var(--c-foto-velo-fuerte) 40%, var(--c-foto-velo) 100%); }
+.promo-con-foto .promo-t { max-width: 78%; text-shadow: 0 1px 12px var(--c-foto-velo-fuerte); }
+.promo-con-foto .precio-mas-promo { background: var(--c-boton-sobre-foto); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); }
+
+/* ---- Carruseles de Favoritos y Ofertas ---- */
+.destacada { margin-top: 28px; }
+.carrusel { display: flex; gap: 12px; overflow-x: auto; overflow-y: hidden; scroll-snap-type: x mandatory; scroll-padding-inline: var(--gutter);
+  margin: 6px calc(-1 * var(--gutter)) 0; padding: 4px var(--gutter) 10px; scrollbar-width: none; overscroll-behavior-x: contain; }
+.carrusel::-webkit-scrollbar { display: none; }
+.tarjeta { flex: 0 0 min(76%, 300px); scroll-snap-align: start; display: flex; flex-direction: column; border-radius: var(--r-bloque);
+  background: var(--c-superficie); overflow: hidden; box-shadow: inset 0 0 0 1px var(--c-foto-borde); transition: transform var(--m-1) ease-out; }
+.tarjeta:active { transform: scale(.985); }
+.tarjeta-abrir { display: flex; flex-direction: column; width: 100%; padding: 0; text-align: left; border-radius: var(--r-bloque) var(--r-bloque) 0 0; }
+.tarjeta-abrir:focus-visible { outline-offset: -3px; }
+.tarjeta-media { position: relative; display: block; aspect-ratio: 16 / 10; overflow: hidden; background: var(--c-superficie-alta); }
+.tarjeta-img { width: 100%; height: 100%; object-fit: cover; }
+.tarjeta-abrir:hover .tarjeta-img.cargada { transform: scale(1.04); transition-duration: var(--m-3); }
+.tarjeta-media::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 55%, var(--c-foto-velo-fuerte) 100%); }
+.tarjeta-ahorro { position: absolute; z-index: 1; left: 12px; bottom: 12px; padding: 5px 10px; border-radius: var(--r-pildora);
+  background: var(--c-texto); color: var(--c-tinta); font-size: var(--t-13); font-weight: 700; }
+.tarjeta-t { display: block; padding: 12px 14px 0; font-size: var(--t-17); font-weight: 700; line-height: 1.25; }
+.tarjeta-eti { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; padding: 3px 14px 0; font-size: var(--t-14); line-height: 1.4; color: var(--c-texto-2); }
+.tarjeta-ref { display: block; padding: 6px 14px 0; }
+.tarjeta-pie { margin-top: auto; display: flex; align-items: center; justify-content: flex-end; gap: 8px; padding: 10px 10px 12px 14px; }
+.tarjeta-pie .precio-mas { white-space: nowrap; }
+.tarjeta-acc { display: flex; align-items: center; gap: 8px; }
+.tarjeta-en { font-size: var(--t-13); color: var(--c-texto-2); }
+.tarjeta-agotada .tarjeta-img { filter: grayscale(.8) brightness(.55); }
+.tarjeta-agotada .tarjeta-t { color: var(--c-texto-2); }
+.p-ahorro { margin-top: 6px; font-size: var(--t-14); line-height: 1.4; color: var(--c-texto-2); }
+.p-ahorro b { color: var(--c-texto); font-weight: 700; }
+
+/* ---- Pedido en curso y Mis pedidos desde la carta ---- */
+.ct-mis { display: flex; flex-direction: column; border-radius: var(--r-ctl); background: var(--c-superficie); overflow: hidden; }
+.ct-mis .ct-activo { border-radius: 0; background: transparent; }
+.ct-mis-btn { width: 100%; min-height: 48px; display: flex; align-items: center; gap: 10px; padding: 8px 12px 8px 16px; text-align: left; font-size: var(--t-15); font-weight: 600; }
+.ct-activo + .ct-mis-btn { border-top: 1px solid var(--c-linea); }
+.ct-mis-btn > .ic:first-child { font-size: 18px; color: var(--c-texto-2); }
+.ct-mis-n { margin-left: auto; min-width: 24px; height: 24px; padding: 0 7px; display: grid; place-items: center; border-radius: var(--r-pildora); background: var(--c-superficie-alta); font-size: var(--t-13); }
+.sg-todos { margin-top: 10px; gap: 8px; font-size: var(--t-15); }
+.sg-todos .ic { font-size: 18px; }
+
+/* ---- 3. Vista individual: hoja con foto ---- */
+.hoja-con-foto { padding-top: 0; }
+.hoja-media { position: relative; flex: none; height: clamp(150px, 27vh, 232px); margin: 0 calc(-1 * var(--gutter)) -4px; overflow: hidden;
+  border-radius: var(--r-hoja) var(--r-hoja) 0 0; background: var(--c-superficie-alta) center / cover no-repeat; }
+.hoja-img { width: 100%; height: 100%; object-fit: cover; }
+.hoja-media::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, var(--c-foto-velo) 0%, transparent 35%, transparent 55%, var(--c-superficie) 100%); }
+.hoja-ref { position: absolute; z-index: 1; left: var(--gutter); top: 16px; padding: 4px 10px; border-radius: var(--r-pildora); font-size: var(--t-13);
+  background: var(--c-boton-sobre-foto); color: var(--c-texto); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); }
+.hoja-con-foto .hoja-asa { position: absolute; z-index: 2; top: 8px; left: 50%; transform: translateX(-50%); background: var(--c-texto-2); }
+.hoja-con-foto .hoja-cab .btn-icono { position: absolute; z-index: 2; top: 12px; right: var(--gutter); border-color: var(--c-foto-borde);
+  background: var(--c-boton-sobre-foto); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); }
+.hoja-con-foto .hoja-cab > div { padding-right: 0; }
+
+/* ---- 4. Mis pedidos ---- */
+.pedidos { padding: 16px var(--gutter) 160px; }
+.mp-nota { margin-top: 8px; font-size: var(--t-14); line-height: 1.45; color: var(--c-texto-2); }
+.mp-filtros { display: flex; gap: 8px; margin: 18px calc(-1 * var(--gutter)) 0; padding: 0 var(--gutter); overflow-x: auto; overflow-y: hidden; scrollbar-width: none; }
+.mp-filtros::-webkit-scrollbar { display: none; }
+.mp-filtro { flex: none; min-height: var(--tap); padding: 0 14px; border-radius: var(--r-pildora); border: 1.5px solid var(--c-linea); color: var(--c-texto-2);
+  font-size: var(--t-15); font-weight: 600; transition: background-color var(--m-1), color var(--m-1), border-color var(--m-1); }
+.mp-filtro span { margin-left: 4px; font-variant-numeric: tabular-nums; opacity: .75; }
+.mp-filtro[aria-pressed="true"] { background: var(--c-texto); border-color: var(--c-texto); color: var(--c-tinta); }
+.mp-lista { list-style: none; margin: 16px 0 0; padding: 0; display: flex; flex-direction: column; gap: 12px; }
+.mp-item { padding: 16px; border-radius: var(--r-bloque); background: var(--c-superficie); display: flex; flex-direction: column; gap: 8px; }
+.mp-cab { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.mp-n .display { font-size: var(--d-40); line-height: 1; color: var(--c-accion); }
+.mp-cancelado .mp-n .display { color: var(--c-texto-2); text-decoration: line-through; text-decoration-thickness: 3px; }
+.mp-meta { font-size: var(--t-14); color: var(--c-texto-2); }
+.mp-lineas { font-size: var(--t-15); line-height: 1.4; }
+.mp-pie { display: flex; align-items: flex-end; justify-content: space-between; flex-wrap: wrap; gap: 10px 12px; margin-top: 4px; padding-top: 12px; border-top: 1px solid var(--c-linea); }
+.mp-total .display { display: block; font-size: var(--d-26); line-height: 1; }
+.mp-total .p-ref { display: block; margin-top: 4px; }
+.mp-acc { display: flex; flex-wrap: wrap; gap: 8px; }
+.mp-acc .btn-chip { padding: 0 14px; font-size: var(--t-14); }
+.mp-acc .btn-chip .ic { font-size: 18px; }
+.mp-suma { margin-top: 16px; font-size: var(--t-15); color: var(--c-texto-2); }
+.mp-suma b { color: var(--c-texto); }
+.mp-vacio { margin-top: 20px; padding: 20px; border-radius: var(--r-bloque); background: var(--c-superficie); display: flex; flex-direction: column; gap: 6px; font-size: var(--t-16); color: var(--c-texto-2); }
+.mp-vacio p:first-child { color: var(--c-texto); font-weight: 600; }
+
+/* ---- 5. Transiciones ----
+   Las pantallas entran con un ascenso corto escalonado; solo al navegar (clase "entrando"), nunca al repintar.
+   Se anima a los hijos y no a la vista, para no mover la barra y el pie, que son fijos. */
+.vista.entrando > :not(.pie-fijo):not(.barra-pedido) { animation: subir-suave var(--m-3) var(--ease-suave) both; }
+.vista.entrando > :nth-child(2) { animation-delay: 40ms; }
+.vista.entrando > :nth-child(3) { animation-delay: 80ms; }
+.vista.entrando > :nth-child(n+4) { animation-delay: 120ms; }
+.vista.entrando .tarjeta { animation: subir-suave var(--m-3) var(--ease-suave) both; }
+.vista.entrando .tarjeta:nth-child(2) { animation-delay: 160ms; }
+.vista.entrando .tarjeta:nth-child(n+3) { animation-delay: 220ms; }
+.vista.entrando .mp-item { animation: subir-suave var(--m-3) var(--ease-suave) both; }
+@keyframes subir-suave { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+.hoja { animation-timing-function: var(--ease-suave); }
+.precio-mas, .btn, .mp-filtro, .ct-mis-btn { transition-timing-function: ease-out; }
+.precio-mas:active, .btn-chip:active, .ct-mis-btn:active { transform: scale(.97); }
+
+/* La foto de la tarjeta viaja hasta la hoja (View Transitions) */
+::view-transition-group(foto-producto) { animation-duration: var(--m-3); animation-timing-function: var(--ease-suave); }
+::view-transition-old(root), ::view-transition-new(root) { animation-duration: var(--m-2); }
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; }
+  .foto { transform: none; }
+}

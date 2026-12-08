@@ -1,0 +1,60 @@
+/* Iteración final: navegación, edición, cancelaciones y estados nuevos */
+
+/* Avisos siempre por encima de la barra o del pie fijo de la pantalla */
+.aviso-deshacer { bottom: calc(var(--sobre-pie, 12px) + env(safe-area-inset-bottom, 0px)); }
+.aviso-simple { bottom: calc(var(--sobre-pie, 16px) + env(safe-area-inset-bottom, 0px)); }
+.aviso-deshacer:not([hidden]) ~ .aviso-simple { bottom: calc(var(--sobre-pie, 16px) + 64px + env(safe-area-inset-bottom, 0px)); }
+body.con-hoja { overflow: hidden; }
+[aria-disabled="true"] { cursor: not-allowed; }
+.contador button[aria-disabled="true"], .cant-hoja button[aria-disabled="true"] { opacity: .45; }
+
+/* Estado neutro "Recibido" (sin color de estado: aún no pasa nada) */
+.estado-recibido { color: var(--c-texto-2); }
+
+/* Carta: pedido en curso */
+.ct-activo { width: 100%; min-height: 52px; display: flex; align-items: center; gap: 10px; padding: 8px 12px 8px 16px; border-radius: var(--r-ctl); background: var(--c-superficie); text-align: left; }
+.ct-activo-t { font-size: var(--t-15); font-weight: 600; white-space: nowrap; }
+.ct-activo .estado { margin-left: auto; font-size: var(--t-14); padding: 4px 10px; white-space: nowrap; }
+.ct-activo-ic { flex: none; font-size: 18px; color: var(--c-texto-2); }
+#ct-activo:empty { display: none; }
+
+/* Mesa: cambio con vuelta atrás */
+.pm-volver { margin-top: -12px; }
+.pm-h1-cambio { margin-top: 24px; }
+.pm-notas { margin-top: 18px; display: flex; flex-direction: column; gap: 8px; padding: 14px 16px; border-radius: var(--r-ctl); background: var(--c-superficie); font-size: var(--t-15); line-height: 1.45; color: var(--c-texto-2); }
+
+/* Hoja de producto: contador de nota, error, quitar */
+.nota-cuenta { font-size: var(--t-13); color: var(--c-texto-2); min-height: 0; }
+.nota-cuenta:empty { display: none; }
+.hoja-err { flex: none; padding: 10px 12px; border-radius: var(--r-ctl); border: 1.5px solid var(--c-error); color: var(--c-error); font-size: var(--t-15); }
+.btn-quitar { align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; min-height: var(--tap); color: var(--c-error); font-size: var(--t-16); font-weight: 600; }
+.btn-quitar .ic { font-size: 18px; }
+.btn-peligro { color: var(--c-error); border-color: var(--c-error); }
+.btn-peligro:hover { border-color: var(--c-error); }
+
+/* Tu pedido: editar y enlace al seguimiento */
+.lp-bs { display: flex; align-items: center; flex-wrap: wrap; gap: 0 14px; }
+.lp-editar { min-height: var(--tap); padding: 0 4px; margin: -10px 0 -10px -4px; font-size: var(--t-14); color: var(--c-texto-2); text-decoration: underline; text-underline-offset: 4px; }
+.ped-seg { margin-top: 12px; gap: 6px; }
+.ped-seg .ic { font-size: 18px; }
+
+/* Pagar: cancelar en curso y datos de Pago móvil */
+.pg-cancelar { align-self: center; font-size: var(--t-15); }
+.pm-datos { margin: 0; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 2px 16px; align-items: center; font-size: var(--t-16); }
+.pm-datos dt { color: var(--c-texto-2); }
+.pm-datos dd { margin: 0; display: flex; align-items: center; justify-content: flex-end; gap: 8px; text-align: right; font-weight: 600; min-height: var(--tap); overflow-wrap: anywhere; }
+.btn-copiar { flex: none; display: inline-flex; align-items: center; gap: 6px; min-height: var(--tap); padding: 0 12px; border-radius: var(--r-ctl); border: 1.5px solid var(--c-borde-control); font-size: var(--t-14); font-weight: 600; }
+.btn-copiar .ic { font-size: 16px; }
+
+/* Seguimiento: varios pedidos, cancelar, cancelado */
+.seguimiento .volver { margin-bottom: 4px; }
+.sg-lista { margin-top: 16px; display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; }
+.sg-lista::-webkit-scrollbar { display: none; }
+.sg-chip { flex: none; min-height: var(--tap); padding: 6px 14px; border-radius: var(--r-ctl); border: 1.5px solid var(--c-linea); display: flex; flex-direction: column; align-items: flex-start; text-align: left; }
+.sg-chip[aria-current="true"] { border-color: var(--c-texto-2); background: var(--c-superficie); }
+.sg-chip-n { font-size: var(--t-16); font-weight: 700; }
+.sg-chip-e { font-size: var(--t-13); color: var(--c-texto-2); }
+.sg-n-cancelado { color: var(--c-texto-2); text-decoration: line-through; text-decoration-thickness: 6px; }
+.sg-cancelar { margin-top: 4px; font-size: var(--t-15); color: var(--c-texto-2); display: flex; align-items: center; flex-wrap: wrap; gap: 0 6px; }
+.sg-cancelar .enlace { font-size: var(--t-15); }
+.rec-cancelado { padding: 10px 12px; border: 2px solid var(--c-tinta); border-radius: 10px; font-size: var(--t-15); font-weight: 600; }

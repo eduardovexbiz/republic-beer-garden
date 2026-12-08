@@ -1,0 +1,63 @@
+</style>
+</head>
+<body>
+<main class="an">
+  <header class="an-cab">
+    <p class="an-pre">Pide desde tu mesa · Republic Beer Garden</p>
+    <h1 class="display an-t">Análisis del estudio de usabilidad</h1>
+    <p class="an-sub">Carga los archivos JSON que descargaste del panel del estudio (uno por participante). Todo se procesa en esta página: nada se envía a ningún servidor.</p>
+  </header>
+
+  <section class="an-carga" aria-labelledby="carga-t">
+    <h2 id="carga-t" class="an-h2">Sesiones</h2>
+    <label class="an-zona" for="archivos" id="zona">
+      <span class="an-zona-t">Elige o arrastra aquí los archivos <b>estudio-*.json</b></span>
+      <span class="an-zona-s">Puedes cargar varios a la vez y sumar más después.</span>
+      <input id="archivos" type="file" accept="application/json,.json" multiple>
+    </label>
+    <p id="carga-estado" class="an-estado" role="status" aria-live="polite"></p>
+    <ul id="sesiones" class="an-sesiones"></ul>
+  </section>
+
+  <div id="informe" hidden>
+    <section aria-labelledby="res-t">
+      <h2 id="res-t" class="an-h2">Resumen</h2>
+      <div id="resumen" class="an-tarjetas"></div>
+      <p id="aviso-muestra" class="an-nota"></p>
+    </section>
+
+    <section aria-labelledby="tar-t">
+      <h2 id="tar-t" class="an-h2">Tareas</h2>
+      <p class="an-nota">Se marca <b>Revisar</b> cuando menos del 80 % lo logró solo o la facilidad media (SEQ) es menor que 5,5 de 7.</p>
+      <div class="an-tabla-envoltura" tabindex="0" role="region" aria-labelledby="tar-t"><table id="tabla-tareas" class="an-tabla"></table></div>
+    </section>
+
+    <section aria-labelledby="sus-t">
+      <h2 id="sus-t" class="an-h2">Satisfacción (SUS)</h2>
+      <p class="an-nota">De 0 a 100. El promedio de referencia de la industria es 68.</p>
+      <div class="an-tabla-envoltura" tabindex="0" role="region" aria-labelledby="sus-t"><table id="tabla-sus" class="an-tabla"></table></div>
+    </section>
+
+    <section aria-labelledby="fri-t">
+      <h2 id="fri-t" class="an-h2">Dónde hubo fricción</h2>
+      <div class="an-columnas">
+        <div><h3 class="an-h3">Toques sobre cosas que no responden</h3><p class="an-nota">Lo que la gente cree que se puede tocar.</p><ol id="muertos" class="an-ranking"></ol></div>
+        <div><h3 class="an-h3">Mensajes de error que aparecieron</h3><ol id="errores" class="an-ranking"></ol></div>
+        <div><h3 class="an-h3">Hojas cerradas sin completar</h3><p class="an-nota">Abrió una hoja y salió con X, Esc, atrás o tocando fuera.</p><ol id="hojas" class="an-ranking"></ol></div>
+        <div><h3 class="an-h3">Botón atrás del teléfono</h3><p class="an-nota">En qué pantalla lo usaron.</p><ol id="atras" class="an-ranking"></ol></div>
+      </div>
+    </section>
+
+    <section aria-labelledby="not-t">
+      <h2 id="not-t" class="an-h2">Notas del moderador y comentarios</h2>
+      <div id="notas"></div>
+    </section>
+
+    <div class="an-acciones">
+      <button type="button" class="an-btn an-principal" id="exportar">Descargar resumen por tarea (CSV)</button>
+      <button type="button" class="an-btn" id="imprimir">Imprimir informe</button>
+      <button type="button" class="an-btn" id="vaciar">Quitar todas las sesiones</button>
+    </div>
+  </div>
+</main>
+<script>

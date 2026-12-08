@@ -1,0 +1,7 @@
+# LF siempre: dist/index.html debe quedar idéntico byte a byte al mock publicado
+* text=auto eol=lf
+*.png binary
+*.webp binary
+*.jpg binary
+*.woff2 binary
+*.zip binary

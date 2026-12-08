@@ -1,0 +1,965 @@
+{
+  "fuente": "Carta entregada por Republic Beer Garden (tal como está en el mock). Precios base en USD.",
+  "tasaDemo": 981,
+  "mesas": 30,
+  "estaciones": [
+    "Cocina",
+    "Parrilla",
+    "Pizzas",
+    "Barra"
+  ],
+  "categorias": [
+    {
+      "id": "promos",
+      "name": "Promos de la semana",
+      "short": "Promos",
+      "ic": "star",
+      "st": "Cocina"
+    },
+    {
+      "id": "combos",
+      "name": "Combos",
+      "short": "Combos",
+      "ic": "combo",
+      "st": "Cocina"
+    },
+    {
+      "id": "parrillas",
+      "name": "Parrillas",
+      "short": "Parrillas",
+      "ic": "flame",
+      "st": "Parrilla"
+    },
+    {
+      "id": "clubhouse",
+      "name": "Club House",
+      "short": "Club House",
+      "ic": "club",
+      "st": "Cocina"
+    },
+    {
+      "id": "burgership",
+      "name": "Burger Ship",
+      "short": "Burger Ship",
+      "ic": "ship",
+      "st": "Cocina"
+    },
+    {
+      "id": "hamburguesas",
+      "name": "Súper hamburguesas",
+      "short": "Hamburguesas",
+      "ic": "burger",
+      "st": "Cocina"
+    },
+    {
+      "id": "snacks",
+      "name": "Snacks",
+      "short": "Snacks",
+      "ic": "fries",
+      "st": "Cocina"
+    },
+    {
+      "id": "ensaladas",
+      "name": "Ensaladas",
+      "short": "Ensaladas",
+      "ic": "salad",
+      "st": "Cocina"
+    },
+    {
+      "id": "pizzas",
+      "name": "Pizzas",
+      "short": "Pizzas",
+      "ic": "pizza",
+      "st": "Pizzas"
+    },
+    {
+      "id": "calzone",
+      "name": "Calzone",
+      "short": "Calzone",
+      "ic": "pizza",
+      "st": "Pizzas"
+    },
+    {
+      "id": "cerveza",
+      "name": "Cerveza",
+      "short": "Cerveza",
+      "ic": "mug",
+      "st": "Barra"
+    },
+    {
+      "id": "bebidas",
+      "name": "Bebidas",
+      "short": "Bebidas",
+      "ic": "glass",
+      "st": "Barra"
+    },
+    {
+      "id": "whiskey",
+      "name": "Whiskey (servicios)",
+      "short": "Whiskey",
+      "ic": "glass",
+      "st": "Barra"
+    },
+    {
+      "id": "rones",
+      "name": "Rones (servicios)",
+      "short": "Rones",
+      "ic": "glass",
+      "st": "Barra"
+    },
+    {
+      "id": "vinos",
+      "name": "Vinos",
+      "short": "Vinos",
+      "ic": "wine",
+      "st": "Barra"
+    },
+    {
+      "id": "descorche",
+      "name": "Descorche",
+      "short": "Descorche",
+      "ic": "wine",
+      "st": "Barra"
+    }
+  ],
+  "productos": [
+    {
+      "id": "promos-02-calzone-peperoni",
+      "cat": "promos",
+      "name": "02 Calzone Peperoni",
+      "price": 12,
+      "desc": "Promo del lunes",
+      "day": 1,
+      "parts": [
+        [
+          "Pizzas",
+          "02 Calzone Peperoni"
+        ]
+      ]
+    },
+    {
+      "id": "promos-02-pizzas-margarita",
+      "cat": "promos",
+      "name": "02 Pizzas Margarita",
+      "price": 16,
+      "desc": "Promo del martes",
+      "day": 2,
+      "parts": [
+        [
+          "Pizzas",
+          "02 Pizzas Margarita"
+        ]
+      ]
+    },
+    {
+      "id": "promos-pizza-margarita-vegetariana-pepsi-1-lt",
+      "cat": "promos",
+      "name": "Pizza Margarita + Vegetariana + Pepsi 1 LT",
+      "price": 24,
+      "desc": "Promo del miércoles",
+      "day": 3,
+      "parts": [
+        [
+          "Pizzas",
+          "Pizza Margarita + Pizza Vegetariana"
+        ],
+        [
+          "Barra",
+          "Pepsi 1 LT"
+        ]
+      ]
+    },
+    {
+      "id": "promos-tabla-snacks",
+      "cat": "promos",
+      "name": "Tabla Snacks",
+      "price": 17,
+      "desc": "Promo del jueves. Incluye 4 Tenders de pollo, 4 dedos de Mozzarella, 4 Tequeños y 4 alitas de pollo BBQ.",
+      "day": 4,
+      "parts": [
+        [
+          "Cocina",
+          "Tabla Snacks"
+        ]
+      ]
+    },
+    {
+      "id": "promos-02-mojito-2x1",
+      "cat": "promos",
+      "name": "02 Mojito 2x1",
+      "price": 5,
+      "desc": "Promo del viernes",
+      "day": 5,
+      "parts": [
+        [
+          "Barra",
+          "02 Mojito (2x1)"
+        ]
+      ]
+    },
+    {
+      "id": "promos-02-tobos-02-mojito-de-regalo",
+      "cat": "promos",
+      "name": "02 Tobos + 02 Mojito de regalo",
+      "price": 20,
+      "desc": "Promo del sábado",
+      "day": 6,
+      "parts": [
+        [
+          "Barra",
+          "02 Tobos + 02 Mojito de regalo"
+        ]
+      ]
+    },
+    {
+      "id": "promos-02-bacon-burger",
+      "cat": "promos",
+      "name": "02 Bacon Burger",
+      "price": 15,
+      "desc": "Promo del domingo",
+      "day": 0,
+      "parts": [
+        [
+          "Cocina",
+          "02 Bacon Burger"
+        ]
+      ]
+    },
+    {
+      "id": "combos-combo-1",
+      "cat": "combos",
+      "name": "Combo 1",
+      "price": 24,
+      "desc": "01 Bacon Burger + Pizza Margarita + Ración de Papas + 02 Refrescos o Cervezas",
+      "opts": [
+        {
+          "id": "bebida",
+          "label": "Elige tus bebidas",
+          "choices": [
+            "Refrescos",
+            "Cervezas"
+          ]
+        }
+      ],
+      "parts": [
+        [
+          "Cocina",
+          "01 Bacon Burger + Ración de Papas"
+        ],
+        [
+          "Pizzas",
+          "Pizza Margarita"
+        ],
+        [
+          "Barra",
+          "02 Refrescos o Cervezas"
+        ]
+      ]
+    },
+    {
+      "id": "combos-combo-2",
+      "cat": "combos",
+      "name": "Combo 2",
+      "price": 16,
+      "desc": "02 Cheese Burger + 01 Ración de papas fritas + 02 Refrescos o Cervezas",
+      "opts": [
+        {
+          "id": "bebida",
+          "label": "Elige tus bebidas",
+          "choices": [
+            "Refrescos",
+            "Cervezas"
+          ]
+        }
+      ],
+      "parts": [
+        [
+          "Cocina",
+          "02 Cheese Burger + 01 Ración de papas fritas"
+        ],
+        [
+          "Barra",
+          "02 Refrescos o Cervezas"
+        ]
+      ]
+    },
+    {
+      "id": "combos-combo-3",
+      "cat": "combos",
+      "name": "Combo 3",
+      "price": 24,
+      "desc": "01 Club House Tradicional + 01 Davidson Burger + 02 Refrescos",
+      "parts": [
+        [
+          "Cocina",
+          "01 Club House Tradicional + 01 Davidson Burger"
+        ],
+        [
+          "Barra",
+          "02 Refrescos"
+        ]
+      ]
+    },
+    {
+      "id": "combos-combo-4",
+      "cat": "combos",
+      "name": "Combo 4",
+      "price": 18,
+      "desc": "02 César Burgers + 01 Ración de papas fritas + 02 Refrescos o Cervezas",
+      "opts": [
+        {
+          "id": "bebida",
+          "label": "Elige tus bebidas",
+          "choices": [
+            "Refrescos",
+            "Cervezas"
+          ]
+        }
+      ],
+      "parts": [
+        [
+          "Cocina",
+          "02 César Burgers + 01 Ración de papas fritas"
+        ],
+        [
+          "Barra",
+          "02 Refrescos o Cervezas"
+        ]
+      ]
+    },
+    {
+      "id": "combos-combo-5",
+      "cat": "combos",
+      "name": "Combo 5",
+      "price": 18,
+      "desc": "02 Bacon Burger + 01 Ración de papas + 02 Refrescos o Cervezas",
+      "opts": [
+        {
+          "id": "bebida",
+          "label": "Elige tus bebidas",
+          "choices": [
+            "Refrescos",
+            "Cervezas"
+          ]
+        }
+      ],
+      "parts": [
+        [
+          "Cocina",
+          "02 Bacon Burger + 01 Ración de papas"
+        ],
+        [
+          "Barra",
+          "02 Refrescos o Cervezas"
+        ]
+      ]
+    },
+    {
+      "id": "combos-combo-6",
+      "cat": "combos",
+      "name": "Combo 6",
+      "price": 39,
+      "desc": "1 Parrilla Mixta + 1 Ración de tequeños estándar + 1 Ración de dedos de Mozzarella + 1 Tobo de 10 Cervezas Polar",
+      "parts": [
+        [
+          "Parrilla",
+          "1 Parrilla Mixta"
+        ],
+        [
+          "Cocina",
+          "1 Ración de tequeños estándar + 1 Ración de dedos de Mozzarella"
+        ],
+        [
+          "Barra",
+          "1 Tobo de 10 Cervezas Polar"
+        ]
+      ]
+    },
+    {
+      "id": "parrillas-parrilla-mixta",
+      "cat": "parrillas",
+      "name": "Parrilla Mixta",
+      "price": 18,
+      "desc": "Excelente parrilla con Solomo, pollo, chorizo Premium, Papas fritas."
+    },
+    {
+      "id": "parrillas-parrilla-2-pers",
+      "cat": "parrillas",
+      "name": "Parrilla 2 Pers",
+      "price": 30,
+      "desc": "Excelente parrilla XL, con 400Gr Solomo, 400Gr pollo, Chorizo Premium, Papas Fritas."
+    },
+    {
+      "id": "clubhouse-tradicional",
+      "cat": "clubhouse",
+      "name": "Tradicional",
+      "price": 14,
+      "desc": "Pollo, jamón, queso amarillo, huevo, vegetales, papas fritas, salsas tradicionales."
+    },
+    {
+      "id": "clubhouse-club-house-bacon",
+      "cat": "clubhouse",
+      "name": "Club House Bacon",
+      "price": 16,
+      "desc": "Pollo, jamón, queso amarillo, huevo, doble tocineta, vegetales, papas fritas, salsas tradicionales."
+    },
+    {
+      "id": "burgership-burgership",
+      "cat": "burgership",
+      "name": "Burgership",
+      "price": 24.9,
+      "desc": "Increíble Barco con: 02 Bacon Burger, Papas fritas Queso/Tocineta, Ración de tequeños.",
+      "opts": [
+        {
+          "id": "papas",
+          "label": "Papas fritas con",
+          "choices": [
+            "Queso",
+            "Tocineta"
+          ],
+          "pre": "papas con "
+        }
+      ]
+    },
+    {
+      "id": "hamburguesas-cheese-burger",
+      "cat": "hamburguesas",
+      "name": "Cheese Burger",
+      "price": 6.9,
+      "desc": "Rica hamburguesa de Carne y queso facilistas",
+      "addons": [
+        {
+          "id": "papas",
+          "label": "Agrega tu ración de papas fritas",
+          "price": 2.99
+        }
+      ]
+    },
+    {
+      "id": "hamburguesas-bacon-burger",
+      "cat": "hamburguesas",
+      "name": "Bacon Burger",
+      "price": 8.9,
+      "desc": "Nunca falla! Burger con Doble carne, queso facilistas, Tocineta",
+      "hl": "Nunca falla",
+      "addons": [
+        {
+          "id": "papas",
+          "label": "Agrega tu ración de papas fritas",
+          "price": 2.99
+        }
+      ]
+    },
+    {
+      "id": "hamburguesas-cesar-burger",
+      "cat": "hamburguesas",
+      "name": "César Burger",
+      "price": 8.9,
+      "desc": "Simplemente Deliciosa! Burger con Pollo Crispy 150Gr combinada en su interior con Rica ensalada César",
+      "addons": [
+        {
+          "id": "papas",
+          "label": "Agrega tu ración de papas fritas",
+          "price": 2.99
+        }
+      ]
+    },
+    {
+      "id": "hamburguesas-davidson-burger",
+      "cat": "hamburguesas",
+      "name": "Davidson Burger",
+      "price": 8.9,
+      "desc": "La consentida de la casa! Burger con Carne 150Gr, queso amarillo, vegetales, pan especial",
+      "hl": "La consentida de la casa",
+      "addons": [
+        {
+          "id": "papas",
+          "label": "Agrega tu ración de papas fritas",
+          "price": 2.99
+        }
+      ]
+    },
+    {
+      "id": "hamburguesas-crispy-burger",
+      "cat": "hamburguesas",
+      "name": "Crispy Burger",
+      "price": 8.9,
+      "desc": "Te gusta el Pollo? Burger con Pollo crispy, queso amarillo facilistas, tocineta, vegetales",
+      "addons": [
+        {
+          "id": "papas",
+          "label": "Agrega tu ración de papas fritas",
+          "price": 2.99
+        }
+      ]
+    },
+    {
+      "id": "hamburguesas-victoria-s-burger",
+      "cat": "hamburguesas",
+      "name": "Victoria's Burger",
+      "price": 9.9,
+      "desc": "Esto es Gourmet! Carne 150Gr, cebolla Caramelizada, Queso Mozzarella.",
+      "hl": "Esto es gourmet",
+      "addons": [
+        {
+          "id": "papas",
+          "label": "Agrega tu ración de papas fritas",
+          "price": 2.99
+        }
+      ]
+    },
+    {
+      "id": "snacks-tabla-snacks",
+      "cat": "snacks",
+      "name": "Tabla Snacks",
+      "price": 18,
+      "desc": "Incluye 4 Tenders de pollo, 4 dedos de Mozzarella, 4 Tequeños y 4 alitas de pollo BBQ."
+    },
+    {
+      "id": "snacks-dedos-de-mozzarella",
+      "cat": "snacks",
+      "name": "Dedos de Mozzarella",
+      "price": 9,
+      "desc": ""
+    },
+    {
+      "id": "snacks-racion-de-tequenos",
+      "cat": "snacks",
+      "name": "Ración de Tequeños",
+      "price": 8,
+      "desc": ""
+    },
+    {
+      "id": "snacks-alitas-de-pollo-bbq",
+      "cat": "snacks",
+      "name": "Alitas de Pollo BBQ",
+      "price": 8,
+      "desc": ""
+    },
+    {
+      "id": "snacks-racion-papas-fritas",
+      "cat": "snacks",
+      "name": "Ración Papas Fritas",
+      "price": 5,
+      "desc": ""
+    },
+    {
+      "id": "snacks-tenders-de-pollo",
+      "cat": "snacks",
+      "name": "Tenders de Pollo",
+      "price": 9,
+      "desc": ""
+    },
+    {
+      "id": "snacks-papas-fritas-con-queso-y-tocineta",
+      "cat": "snacks",
+      "name": "Papas Fritas con Queso y Tocineta",
+      "price": 9,
+      "desc": ""
+    },
+    {
+      "id": "ensaladas-cesar-con-pollo-y-tocineta",
+      "cat": "ensaladas",
+      "name": "César con Pollo y Tocineta",
+      "price": 11.9,
+      "desc": "Deliciosa ensalada de lechuga, aderezo César, 200 Grs de Pollo, queso parmesano, pan tostado, trocitos de tocineta."
+    },
+    {
+      "id": "pizzas-margarita",
+      "cat": "pizzas",
+      "name": "Margarita",
+      "price": 11,
+      "desc": "Deliciosa Pizza con Salsa Napoli, Mozzarella y Jamón"
+    },
+    {
+      "id": "pizzas-vegetariana",
+      "cat": "pizzas",
+      "name": "Vegetariana",
+      "price": 15,
+      "desc": "Salsa Napoli, Mozzarella, Champiñones frescos, Pimentón, Cebolla, Maíz, Aceitunas Negras"
+    },
+    {
+      "id": "pizzas-peperoni",
+      "cat": "pizzas",
+      "name": "Peperoni",
+      "price": 16,
+      "desc": "Salsa Napoli, Mozzarella, Peperoni, Queso Parmesano"
+    },
+    {
+      "id": "pizzas-4-estaciones",
+      "cat": "pizzas",
+      "name": "4 Estaciones",
+      "price": 17,
+      "desc": "Salsa Napoli, Mozzarella, Aceitunas Negras, Pimentón, Salchichón, Champiñones Frescos, Anchoas"
+    },
+    {
+      "id": "pizzas-genova-pesto",
+      "cat": "pizzas",
+      "name": "Genova Pesto",
+      "price": 17,
+      "desc": "Pizza con Deliciosa salsa Pesto de la casa, queso mozzarella, tomate y un toque de queso Parmesano."
+    },
+    {
+      "id": "calzone-calzone-queso",
+      "cat": "calzone",
+      "name": "Calzone Queso",
+      "price": 6.9,
+      "desc": "Una explosión de suavidad con una mezcla de queso Mozzarella y especias italianas. Envuelto en nuestra masa artesanal dorada."
+    },
+    {
+      "id": "calzone-calzone-peperoni",
+      "cat": "calzone",
+      "name": "Calzone Peperoni",
+      "price": 7.9,
+      "desc": "El equilibrio perfecto entre rodajas de pepperoni crujiente, mozzarella fundido y un toque de salsa napolitana, un clásico."
+    },
+    {
+      "id": "calzone-calzone-nutella",
+      "cat": "calzone",
+      "name": "Calzone Nutella",
+      "price": 7.9,
+      "desc": "Increíble Calzone crujiente relleno de deliciosa Nutella"
+    },
+    {
+      "id": "cerveza-polarcita",
+      "cat": "cerveza",
+      "name": "Polarcita",
+      "price": 10,
+      "desc": "Tobo de 10 $10 / Unidad $1.20",
+      "variants": [
+        {
+          "label": "Tobo de 10",
+          "price": 10
+        },
+        {
+          "label": "Unidad",
+          "price": 1.2
+        }
+      ]
+    },
+    {
+      "id": "cerveza-polar-light",
+      "cat": "cerveza",
+      "name": "Polar Light",
+      "price": 10,
+      "desc": "Tobo de 10 $10 / Unidad $1.20",
+      "variants": [
+        {
+          "label": "Tobo de 10",
+          "price": 10
+        },
+        {
+          "label": "Unidad",
+          "price": 1.2
+        }
+      ]
+    },
+    {
+      "id": "cerveza-solera-azul",
+      "cat": "cerveza",
+      "name": "Solera Azul",
+      "price": 15,
+      "desc": "Tobo de 10 $15 / Unidad $2.00",
+      "variants": [
+        {
+          "label": "Tobo de 10",
+          "price": 15
+        },
+        {
+          "label": "Unidad",
+          "price": 2
+        }
+      ]
+    },
+    {
+      "id": "cerveza-solera-verde",
+      "cat": "cerveza",
+      "name": "Solera Verde",
+      "price": 15,
+      "desc": "Tobo de 10 $15 / Unidad $2.00",
+      "variants": [
+        {
+          "label": "Tobo de 10",
+          "price": 15
+        },
+        {
+          "label": "Unidad",
+          "price": 2
+        }
+      ]
+    },
+    {
+      "id": "cerveza-coronita",
+      "cat": "cerveza",
+      "name": "Coronita",
+      "price": 15,
+      "desc": "Tobo de 10 $15 / Unidad $2.50",
+      "variants": [
+        {
+          "label": "Tobo de 10",
+          "price": 15
+        },
+        {
+          "label": "Unidad",
+          "price": 2.5
+        }
+      ]
+    },
+    {
+      "id": "cerveza-corona",
+      "cat": "cerveza",
+      "name": "Corona",
+      "price": 16,
+      "desc": "Tobo de 10 $16 / Unidad $3.50",
+      "variants": [
+        {
+          "label": "Tobo de 10",
+          "price": 16
+        },
+        {
+          "label": "Unidad",
+          "price": 3.5
+        }
+      ]
+    },
+    {
+      "id": "cerveza-heineken",
+      "cat": "cerveza",
+      "name": "Heineken",
+      "price": 20,
+      "desc": "Tobo de 10 $20 / Unidad $3.50",
+      "variants": [
+        {
+          "label": "Tobo de 10",
+          "price": 20
+        },
+        {
+          "label": "Unidad",
+          "price": 3.5
+        }
+      ]
+    },
+    {
+      "id": "bebidas-breeze-ice-vodka",
+      "cat": "bebidas",
+      "name": "Breeze Ice Vodka",
+      "price": 4.5,
+      "desc": ""
+    },
+    {
+      "id": "bebidas-refresco",
+      "cat": "bebidas",
+      "name": "Refresco",
+      "price": 2.49,
+      "desc": ""
+    },
+    {
+      "id": "bebidas-jugo-natural-grande",
+      "cat": "bebidas",
+      "name": "Jugo Natural Grande",
+      "price": 4.99,
+      "desc": ""
+    },
+    {
+      "id": "bebidas-jugo-natural-pequeno",
+      "cat": "bebidas",
+      "name": "Jugo Natural Pequeño",
+      "price": 3.99,
+      "desc": ""
+    },
+    {
+      "id": "bebidas-trago-de-whisky-8-anos",
+      "cat": "bebidas",
+      "name": "Trago de Whisky 8 años",
+      "price": 5,
+      "desc": ""
+    },
+    {
+      "id": "bebidas-trago-de-whisky-12-anos",
+      "cat": "bebidas",
+      "name": "Trago de Whisky 12 años",
+      "price": 7,
+      "desc": ""
+    },
+    {
+      "id": "bebidas-trago-de-ron",
+      "cat": "bebidas",
+      "name": "Trago de Ron",
+      "price": 4,
+      "desc": ""
+    },
+    {
+      "id": "bebidas-trago-de-ron-premium",
+      "cat": "bebidas",
+      "name": "Trago de Ron Premium",
+      "price": 5,
+      "desc": ""
+    },
+    {
+      "id": "whiskey-grants-8-anos",
+      "cat": "whiskey",
+      "name": "Grants 8 años",
+      "price": 45,
+      "desc": "Servicio"
+    },
+    {
+      "id": "whiskey-grants-12-anos",
+      "cat": "whiskey",
+      "name": "Grants 12 años",
+      "price": 50,
+      "desc": "Servicio"
+    },
+    {
+      "id": "whiskey-black-white-750ml",
+      "cat": "whiskey",
+      "name": "Black & White 750ml",
+      "price": 45,
+      "desc": "Servicio"
+    },
+    {
+      "id": "whiskey-buchanans-12-anos",
+      "cat": "whiskey",
+      "name": "Buchanans 12 años",
+      "price": 80,
+      "desc": "Servicio"
+    },
+    {
+      "id": "whiskey-buchanans-18-anos",
+      "cat": "whiskey",
+      "name": "Buchanans 18 años",
+      "price": 150,
+      "desc": "Servicio"
+    },
+    {
+      "id": "whiskey-old-parr-silver",
+      "cat": "whiskey",
+      "name": "Old Parr Silver",
+      "price": 60,
+      "desc": "Servicio"
+    },
+    {
+      "id": "whiskey-old-parr",
+      "cat": "whiskey",
+      "name": "Old Parr",
+      "price": 80,
+      "desc": "Servicio"
+    },
+    {
+      "id": "whiskey-etiqueta-negra",
+      "cat": "whiskey",
+      "name": "Etiqueta Negra",
+      "price": 70,
+      "desc": "Servicio"
+    },
+    {
+      "id": "rones-santa-teresa-gran-reserva",
+      "cat": "rones",
+      "name": "Santa Teresa Gran Reserva",
+      "price": 25,
+      "desc": "Servicio"
+    },
+    {
+      "id": "rones-santa-teresa-linaje",
+      "cat": "rones",
+      "name": "Santa Teresa Linaje",
+      "price": 35,
+      "desc": "Servicio"
+    },
+    {
+      "id": "rones-santa-teresa-1796",
+      "cat": "rones",
+      "name": "Santa Teresa 1796",
+      "price": 45,
+      "desc": "Servicio"
+    },
+    {
+      "id": "rones-cacique-anejo",
+      "cat": "rones",
+      "name": "Cacique Añejo",
+      "price": 25,
+      "desc": "Servicio"
+    },
+    {
+      "id": "rones-cacique-500",
+      "cat": "rones",
+      "name": "Cacique 500",
+      "price": 35,
+      "desc": "Servicio"
+    },
+    {
+      "id": "rones-cacique-leyenda",
+      "cat": "rones",
+      "name": "Cacique Leyenda",
+      "price": 40,
+      "desc": "Servicio"
+    },
+    {
+      "id": "vinos-copa-de-vino",
+      "cat": "vinos",
+      "name": "Copa de Vino",
+      "price": 4.99,
+      "desc": ""
+    },
+    {
+      "id": "vinos-servicio-botella-de-vino",
+      "cat": "vinos",
+      "name": "Servicio Botella de Vino",
+      "price": 24.99,
+      "desc": ""
+    },
+    {
+      "id": "vinos-botella-de-vino-premium",
+      "cat": "vinos",
+      "name": "Botella de Vino Premium",
+      "price": 29.99,
+      "desc": ""
+    },
+    {
+      "id": "descorche-descorche-ron",
+      "cat": "descorche",
+      "name": "Descorche Ron",
+      "price": 20,
+      "desc": ""
+    },
+    {
+      "id": "descorche-descorche-whiskey",
+      "cat": "descorche",
+      "name": "Descorche Whiskey",
+      "price": 30,
+      "desc": ""
+    },
+    {
+      "id": "descorche-descorche-de-vino",
+      "cat": "descorche",
+      "name": "Descorche de Vino",
+      "price": 20,
+      "desc": ""
+    }
+  ],
+  "pedidosDeEjemplo": [
+    {
+      "mesa": 4,
+      "total": 28,
+      "estaciones": [
+        "Parrilla",
+        "Barra"
+      ]
+    },
+    {
+      "mesa": 21,
+      "total": 40.8,
+      "estaciones": [
+        "Cocina",
+        "Pizzas"
+      ]
+    },
+    {
+      "mesa": 9,
+      "total": 18,
+      "estaciones": [
+        "Cocina",
+        "Barra"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+/* ---------- Piezas comunes de los capítulos ---------- */
+:root{--chalk-mute:#7C7468;--surface:#1F1B18;--surface-2:#2A2520}
+.ic{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.chap{max-width:1140px;margin:0 auto;padding:22px 16px 64px}
+.chap-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:14px 24px;margin-bottom:22px}
+.chap-head .display{font-size:clamp(32px,8vw,56px)}
+.chap-head .lead{max-width:44ch;margin-top:8px}
+.tag-demo{
+  display:inline-flex;align-items:center;min-height:32px;padding:0 14px;margin:0;
+  border:1.5px dashed var(--chalk-dim);border-radius:999px;
+  font:700 13.5px/1.2 var(--body);color:var(--chalk);
+}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  min-height:48px;padding:0 22px;border-radius:999px;
+  border:1.5px solid var(--line);background:transparent;color:var(--chalk);
+  font:800 16px/1 var(--body);cursor:pointer;text-decoration:none;
+  transition:filter .2s,transform .2s,border-color .2s,background .2s;
+}
+.btn:hover{border-color:var(--chalk-dim)}
+.btn:active{transform:scale(.98)}
+.btn.primary{background:var(--yellow);border-color:var(--yellow);color:var(--brown)}
+.btn.primary:hover{filter:brightness(1.06)}
+.btn.big{min-height:56px;font-size:17px}
+.btn[disabled]{opacity:.45;cursor:not-allowed;transform:none}
+.btn.wa-btn{background:var(--wa);border-color:var(--wa);color:var(--wa-ink)}
+.btn.wa-btn svg{width:22px;height:22px}
+.link{
+  position:relative;display:inline;padding:0;border:0;background:none;color:var(--yellow);
+  font:inherit;font-weight:700;text-decoration:underline;text-underline-offset:3px;cursor:pointer;
+}
+.link::after{content:"";position:absolute;inset:-12px -6px}
+.card{background:var(--surface);border-radius:20px;padding:18px}
+.card h3{margin:0 0 4px;font:800 18px/1.2 var(--body)}
+.card .note{margin:0;font:400 14px/1.4 var(--body);color:var(--chalk-dim)}
+.tbl-view{width:100%;border-collapse:collapse;font-size:14px}
+.tbl-view th,.tbl-view td{padding:8px 6px;text-align:left;border-bottom:1px solid var(--line)}
+.tbl-view th{font-weight:700;color:var(--chalk-dim)}
+.tbl-view td:last-child,.tbl-view th:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.tbl-wrap{max-height:260px;overflow:auto;margin-top:10px}
+
