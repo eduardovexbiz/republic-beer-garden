@@ -4,7 +4,7 @@ export type Rol = 'mesonero' | 'caja' | 'admin';
 
 export interface Zona { id: number; nombre: string }
 export interface Mesa { id: number; numero: number; zona_id: number; token: string; mesonero_id: string | null }
-export interface Personal { user_id: string; nombre: string; rol: Rol }
+export interface Personal { user_id: string; nombre: string; rol: Rol; activo: boolean }
 
 export interface Variante { label: string; price: number; unidades?: number }
 export interface Producto { id: string; categoria_id: string; nombre: string; descripcion?: string; precio_usd: number; variantes?: Variante[]; disponible: boolean }
@@ -25,4 +25,7 @@ export interface Pago { id: string; cuenta_id: string; medio: 'pago_movil' | 'de
 export interface LineaPedida { producto_id: string; variante?: string; cantidad: number; nota?: string }
 
 /** Foto completa que ven los paneles del personal. */
-export interface Local { zonas: Zona[]; mesas: Mesa[]; personal: Personal[]; cuentas: Cuenta[]; pedidos: Pedido[]; llamadas: Llamada[]; tareas: Tarea[]; pagos: Pago[]; tasa: number }
+export interface Local { zonas: Zona[]; mesas: Mesa[]; personal: Personal[]; cuentas: Cuenta[]; pedidos: Pedido[]; llamadas: Llamada[]; tareas: Tarea[]; pagos: Pago[]; tasa: number; agotados: string[] }
+
+/** Lo que ve el cliente de su mesa. */
+export interface EstadoMesa { mesa: number; zona: string; mesonero: string | null; cuentaId: string | null; estadoCuenta: EstadoCuenta | null; pedidos: Pedido[]; pagos: Pago[]; consumo: number; tasa: number; agotados: string[] }
